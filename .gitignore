@@ -1,0 +1,5 @@
+build/
+*.7z
+*.iso
+Disaster Report source*/
+.DS_Store
