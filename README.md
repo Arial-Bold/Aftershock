@@ -1,3 +1,6 @@
+<img width="1600" height="1200" alt="2-done" src="https://github.com/user-attachments/assets/fc49dd1f-2dac-4950-aebb-5ecd30155ba5" />
+
+
 # Aftershock
 
 Aftershock takes your own copy of **Disaster Report** for the PlayStation 2 and gives you the game's program as C source code: Irem's earthquake survival game, the North American version (SLUS-20561), decompiled function by function.
